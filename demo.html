@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Card Design</title>
+
+
+<style>
+   /* Reset styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #df5f39, #2c2e4a); /* Sample gradient */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background: rgba(0, 0, 0, 0.6); /* Semi-transparent dark */
+  color: #fff;
+  padding: 30px 25px;
+  width: 320px;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  position: relative;
+
+  /* Rounded top-right corner shape */
+  clip-path: polygon(
+    0 0,
+    calc(100% - 40px) 0,
+    100% 40px,
+    100% 100%,
+    0% 100%
+  );
+
+  /* ✅ Border added here */
+  border: 1px solid rgba(255, 255, 255, 1);
+}
+
+.card-number {
+  font-weight: bold;
+  font-size: 1.2rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.card-title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 0 0 15px 0;
+  line-height: 1.2;
+}
+
+.card-text {
+  font-size: 1rem;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+
+</style>
+
+
+</head>
+<body>
+  <div class="card">
+    <span class="card-number">03.</span>
+    <h2 class="card-title">Players first & foremost</h2>
+    <p class="card-text">
+      We aim to create titles that players love, so our games are developed with them in mind from the start.
+    </p>
+  </div>
+</body>
+</html>

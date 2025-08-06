@@ -1,0 +1,10 @@
+@font-face {
+    font-family: 'Realce Black v0.006';
+    src: url('Realce-Blackv0006.woff2') format('woff2'),
+        url('Realce-Blackv0006.woff') format('woff'),
+        url('Realce-Blackv0006.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
